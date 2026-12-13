@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowUpRight, Music, Pill, TrainFront, PawPrint, Footprints, PenLine } from "lucide-react";
 import { site } from "@/data/site";
 import { Reveal, WordsUp } from "@/components/ui/Reveal";
+import { Postcard } from "@/components/about/Postcard";
 
 export const metadata: Metadata = { title: "About Sarah", description: "Author, hospital pharmacist and musician living in Far North Queensland." };
 
@@ -69,16 +70,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="relative my-10 overflow-hidden">
-        <div className="relative h-[60vh] min-h-[22rem]">
-          <Image src="/images/tablelands.webp" alt="Rolling green hills under a big blue sky in Far North Queensland" fill sizes="100vw" className="object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/10 to-transparent" />
-          <div className="container-x absolute inset-x-0 bottom-10">
-            <p className="max-w-3xl font-display text-[clamp(2rem,4.5vw,3.6rem)] font-semibold leading-tight text-paper">I&apos;m so excited to share my stories with you and inspire young readers to learn through play and imagination.</p>
-            <p className="mt-3 font-hand text-3xl text-butter">Thanks for being here!</p>
-          </div>
-        </div>
-      </section>
+      <Postcard />
 
       <section className="py-16">
         <div className="container-x">

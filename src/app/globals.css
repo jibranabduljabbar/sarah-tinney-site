@@ -115,6 +115,13 @@
   .btn-ghost:hover { background: var(--color-butter); }
   .card-lift { transition: transform 0.5s var(--ease-soft), box-shadow 0.5s var(--ease-soft); }
   .card-lift:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -30px rgba(23, 35, 59, 0.35); }
+  .stamp {
+    --r: 5px;
+    padding: calc(2 * var(--r));
+    mask:
+      radial-gradient(var(--r), #0000 98%, #000) round calc(-1.5 * var(--r)) calc(-1.5 * var(--r)) / calc(3 * var(--r)) calc(3 * var(--r)),
+      linear-gradient(#000 0 0) no-repeat 50% / calc(100% - 3 * var(--r)) calc(100% - 3 * var(--r));
+  }
   .wavy-underline {
     text-decoration: underline wavy var(--color-teal);
     text-decoration-thickness: 2px;
